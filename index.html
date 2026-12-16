@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- ============ SEO ============ -->
+  <title>Aarushi Mamgain — Website Design & Custom Coded Websites</title>
+  <meta name="description" content="I design and code fast, custom websites that turn visitors into customers. Landing pages, business sites, e-commerce, SaaS and redesigns. Hand-coded, responsive, SEO-ready." />
+  <meta name="author" content="Aarushi Mamgain" />
+  <meta name="theme-color" content="#f4f1ea" />
+  <!-- TODO: replace with your real domain once deployed -->
+  <link rel="canonical" href="https://your-domain.com/" />
+
+  <!-- Open Graph / social previews -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aarushi Mamgain — Custom Coded Websites" />
+  <meta property="og:description" content="Fast, hand-coded websites that turn visitors into customers. See live projects and start yours." />
+  <meta property="og:url" content="https://your-domain.com/" />
+  <!-- TODO: add a 1200×630 image at assets/og-image.jpg -->
+  <meta property="og:image" content="https://your-domain.com/assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Aarushi Mamgain — Custom Coded Websites" />
+  <meta name="twitter:description" content="Fast, hand-coded websites that turn visitors into customers." />
+  <meta name="twitter:image" content="https://your-domain.com/assets/og-image.jpg" />
+
+  <!-- Favicon (placeholder — replace assets/favicon.svg with your own) -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/favicon.svg" />
+
+  <!-- ============ Fonts (preloaded, display=swap) ============ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Inter:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Inter:wght@400;500;600&display=swap" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Marks JS as available (enables entrance animations). Safety net: if scripts fail to load, show everything. -->
+  <script>
+    document.documentElement.classList.add("js");
+    setTimeout(function () { if (!window.__ready) document.documentElement.classList.remove("js"); }, 3500);
+  </script>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Aarushi Mamgain — Web Design & Development",
+    "description": "Custom coded websites: landing pages, business sites, e-commerce, SaaS pages and redesigns.",
+    "areaServed": "Worldwide",
+    "address": { "@type": "PostalAddress", "addressCountry": "IN" },
+    "founder": { "@type": "Person", "name": "Aarushi Mamgain" }
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Aarushi Mamgain — home">
+        <span class="logo__mark">AM</span>
+        <span class="logo__text">Aarushi Mamgain</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="nav-list">
+          <span class="sr-only">Menu</span><span class="nav__bars" aria-hidden="true"></span>
+        </button>
+        <ul class="nav__list" id="nav-list">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact" class="btn btn--small btn--accent magnetic">Start a Project</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow hero__eyebrow"><span class="status-dot" aria-hidden="true"></span> Available for new projects · India → Worldwide</p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="line"><span class="line__inner">I design &amp; code</span></span>
+            <span class="line"><span class="line__inner">websites that turn</span></span>
+            <span class="line"><span class="line__inner">visitors into <span class="accent-text">customers.</span></span></span>
+          </h1>
+          <p class="hero__sub">Fast, hand-coded websites for founders, local businesses and product teams. No templates and no bloat, just clean code built to rank and convert.</p>
+          <div class="hero__ctas">
+            <a href="#work" class="btn btn--accent btn--lg magnetic">See My Work <span aria-hidden="true">↓</span></a>
+            <a href="#contact" class="btn btn--ghost btn--lg magnetic">Start a Project <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <!-- Floating mini site previews (filled from the PROJECTS array in main.js) -->
+        <div class="hero__previews" aria-hidden="true" id="hero-previews"></div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true"><span></span>Scroll</div>
+    </section>
+
+    <!-- ================= WORK / SCROLL SHOWCASE ================= -->
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="container work__head reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2 class="section-title" id="work-title">Real sites, <span class="soft">live and shipped.</span></h2>
+        <p class="section-sub">Scroll to browse each project the way a visitor would.</p>
+      </div>
+
+      <!-- Desktop: pinned showcase (built by JS) -->
+      <div class="showcase" id="showcase">
+        <div class="showcase__glow" aria-hidden="true"></div>
+        <div class="container showcase__inner">
+          <!-- Text panel -->
+          <div class="showcase__panel" aria-live="polite">
+            <div class="showcase__counter"><span class="showcase__num" id="sc-num">01</span><span class="showcase__total">/ <span id="sc-total">04</span></span></div>
+            <p class="showcase__type" id="sc-type"></p>
+            <h3 class="showcase__name" id="sc-name"></h3>
+            <p class="showcase__desc" id="sc-desc"></p>
+            <ul class="tags" id="sc-tags"></ul>
+            <div class="showcase__ctas">
+              <a class="btn btn--accent magnetic" id="sc-live" href="#" target="_blank" rel="noopener">Visit Live Site <span aria-hidden="true">↗</span></a>
+              <button class="btn btn--ghost magnetic" id="sc-details" type="button">View Details</button>
+            </div>
+          </div>
+
+          <!-- Browser + phone mockups -->
+          <div class="showcase__stage">
+            <div class="browser" id="sc-browser">
+              <div class="browser__bar">
+                <span class="browser__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <div class="browser__url"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 7V5a3 3 0 0 1 6 0v2h.5A1.5 1.5 0 0 1 13 8.5v4a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 3 12.5v-4A1.5 1.5 0 0 1 4.5 7H5Zm1.5 0h3V5a1.5 1.5 0 0 0-3 0v2Z" fill="currentColor"/></svg><span id="sc-url"></span></div>
+                <span class="browser__spacer" aria-hidden="true"></span>
+              </div>
+              <div class="browser__viewport" id="sc-viewport"><!-- project layers injected --></div>
+            </div>
+            <div class="phone" aria-hidden="true">
+              <div class="phone__notch"></div>
+              <div class="phone__viewport" id="sc-phone"><!-- mobile layers injected --></div>
+            </div>
+          </div>
+
+          <!-- Progress / jump nav -->
+          <nav class="showcase__progress" aria-label="Jump to project">
+            <div class="showcase__track"><div class="showcase__fill" id="sc-fill"></div></div>
+            <ol id="sc-dots"></ol>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Mobile / reduced-motion: stacked cards (built by JS) -->
+      <div class="container work__stack" id="work-stack"></div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Services</p>
+          <h2 class="section-title" id="services-title">Whatever you sell, <span class="soft">I'll build the site for it.</span></h2>
+        </div>
+        <ul class="services__grid" id="services-grid">
+          <li class="card service reveal">
+            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 9h16M8 13h8M8 16h5"/></svg>
+            <h3>Landing Pages</h3><p>One focused page built to turn ad clicks into sign-ups and sales.</p>
+          </li>
+          <li class="card service reveal">
+            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg>
+            <h3>Business Websites</h3><p>A credible, multi-page site that wins trust and brings in leads.</p>
+          </li>
+          <li class="card service reveal">
+            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4 21a8 8 0 0 1 16 0"/></svg>
+            <h3>Portfolios</h3><p>Show your work in a way that gets you hired, not scrolled past.</p>
+          </li>
+          <li class="card service reveal">
+            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h15l-2 9H8L6 3H3M9 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2ZM18 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg>
+            <h3>E-commerce Storefronts</h3><p>Fast product pages and checkout flows with secure payments.</p>
+          </li>
+          <li class="card service reveal">
+            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <h3>Restaurants &amp; Local</h3><p>Menus, bookings and maps, so nearby customers find you and visit.</p>
+          </li>
+          <li class="card service reveal">
+            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l3-4 3 2 5-6"/></svg>
+            <h3>SaaS &amp; Product Pages</h3><p>Clear product storytelling and interactive demos that convert trials.</p>
+          </li>
+          <li class="card service reveal">
+            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 5v6h-6"/></svg>
+            <h3>Redesigns</h3><p>Turn a dated, slow site into a modern one without losing your SEO.</p>
+          </li>
+          <li class="card service service--cta reveal">
+            <h3>Something else?</h3><p>If it runs in a browser, I can build it. Tell me what you need.</p>
+            <a href="#contact" class="link-arrow">Let's talk <span aria-hidden="true">→</span></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= PROCESS (sticky stacking cards) ================= -->
+    <section class="process section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head process__head reveal">
+          <p class="eyebrow">Process</p>
+          <h2 class="section-title" id="process-title">From first call to launch, <span class="soft">in four steps.</span></h2>
+          <p class="section-sub">A clear plan, no surprises. Here's exactly what happens at each stage and what you get from it.</p>
+        </div>
+
+        <ol class="pcards">
+          <!-- 01 Discovery -->
+          <li class="pcard pcard--paper" style="--i:0">
+            <div class="pcard__inner">
+              <div class="pcard__copy">
+                <div class="pcard__top"><span class="pcard__num">01</span><span class="pcard__label">Phase one</span></div>
+                <h3 class="pcard__title">Discovery</h3>
+                <p class="pcard__text">We talk through your goals, audience and competitors. Then I send a clear scope, timeline and fixed quote, so you know exactly what you're getting before we start.</p>
+                <ul class="pcard__gets" aria-label="What you get">
+                  <li>Discovery call</li><li>Project scope</li><li>Fixed quote</li><li>Timeline</li>
+                </ul>
+              </div>
+              <div class="pcard__visual" aria-hidden="true">
+                <div class="v-brief">
+                  <p class="v-brief__title">Project brief</p>
+                  <ul>
+                    <li><i></i><span>Goal: more enquiries</span></li>
+                    <li><i></i><span>Audience: local + mobile</span></li>
+                    <li><i></i><span>Pages: 5 + contact</span></li>
+                    <li><i></i><span>Launch date agreed</span></li>
+                  </ul>
+                  <div class="v-brief__stamp">Approved</div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- 02 Design -->
+          <li class="pcard pcard--sand" style="--i:1">
+            <div class="pcard__inner">
+              <div class="pcard__copy">
+                <div class="pcard__top"><span class="pcard__num">02</span><span class="pcard__label">Phase two</span></div>
+                <h3 class="pcard__title">Design</h3>
+                <p class="pcard__text">I design the layout and visuals around your brand and content. You review the design and ask for changes before a single line of code is written.</p>
+                <ul class="pcard__gets" aria-label="What you get">
+                  <li>Page layouts</li><li>Mobile + desktop</li><li>Revision rounds</li>
+                </ul>
+              </div>
+              <div class="pcard__visual" aria-hidden="true">
+                <div class="v-wire">
+                  <div class="v-wire__nav"><b></b><span></span><span></span><span></span></div>
+                  <div class="v-wire__hero"><div><b></b><b></b><i></i></div><div class="v-wire__img"></div></div>
+                  <div class="v-wire__row"><div></div><div></div><div></div></div>
+                  <div class="v-wire__swatches"><i></i><i></i><i></i><i></i><span>Aa</span></div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- 03 Development -->
+          <li class="pcard pcard--ink" style="--i:2">
+            <div class="pcard__inner">
+              <div class="pcard__copy">
+                <div class="pcard__top"><span class="pcard__num">03</span><span class="pcard__label">Phase three</span></div>
+                <h3 class="pcard__title">Development</h3>
+                <p class="pcard__text">I hand-code the site so it's responsive, fast and SEO-ready. You get a live preview link from day one and can watch it come together.</p>
+                <ul class="pcard__gets" aria-label="What you get">
+                  <li>Live preview link</li><li>Responsive build</li><li>SEO setup</li><li>Speed tuning</li>
+                </ul>
+              </div>
+              <div class="pcard__visual" aria-hidden="true">
+                <div class="v-code">
+                  <div class="v-code__bar"><i></i><i></i><i></i><span>index.html</span></div>
+<pre><code><span class="t-m">&lt;section</span> <span class="t-a">class</span>=<span class="t-s">"hero"</span><span class="t-m">&gt;</span>
+  <span class="t-m">&lt;h1&gt;</span>Fresh bread, daily<span class="t-m">&lt;/h1&gt;</span>
+  <span class="t-m">&lt;a</span> <span class="t-a">href</span>=<span class="t-s">"#order"</span><span class="t-m">&gt;</span>Order now<span class="t-m">&lt;/a&gt;</span>
+<span class="t-m">&lt;/section&gt;</span>
+
+<span class="t-c">/* mobile-first, no frameworks */</span>
+<span class="t-a">.hero</span> { <span class="t-k">display</span>: grid; }<span class="v-code__caret"></span></code></pre>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- 04 Launch -->
+          <li class="pcard pcard--accent" style="--i:3">
+            <div class="pcard__inner">
+              <div class="pcard__copy">
+                <div class="pcard__top"><span class="pcard__num">04</span><span class="pcard__label">Phase four</span></div>
+                <h3 class="pcard__title">Launch &amp; Support</h3>
+                <p class="pcard__text">I connect your domain, deploy, and test on real devices. After launch I stay on hand for fixes, updates and new pages.</p>
+                <ul class="pcard__gets" aria-label="What you get">
+                  <li>Domain + hosting</li><li>Device testing</li><li>Post-launch support</li>
+                </ul>
+              </div>
+              <div class="pcard__visual" aria-hidden="true">
+                <div class="v-launch">
+                  <div class="v-launch__status"><i></i>Live<span>yourbusiness.com</span></div>
+                  <div class="v-launch__scores">
+                    <div class="v-ring" style="--v:.96"><b>Performance</b></div>
+                    <div class="v-ring" style="--v:.98"><b>SEO</b></div>
+                    <div class="v-ring" style="--v:1"><b>Mobile</b></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= WHY ME ================= -->
+    <section class="why section" aria-labelledby="why-title">
+      <div class="container why__inner">
+        <div class="section-head why__head reveal">
+          <p class="eyebrow">Why work with me</p>
+          <h2 class="section-title" id="why-title">Built by hand. <span class="soft">Built to perform.</span></h2>
+          <p class="section-sub">You work directly with the person designing and writing your code, with no agency layers and no handoffs.</p>
+          <a href="#contact" class="btn btn--accent magnetic">Start a Project <span aria-hidden="true">→</span></a>
+        </div>
+        <ul class="why__list">
+          <li class="why__item reveal"><span class="why__mark" aria-hidden="true">✦</span><div><h3>Hand-coded, not templated</h3><p>Every line is written for your site, so there's no theme bloat and no plugin conflicts.</p></div></li>
+          <li class="why__item reveal"><span class="why__mark" aria-hidden="true">✦</span><div><h3>Fast loading</h3><p>Optimized images, lean code and a 90+ Lighthouse score target, because slow sites lose customers.</p></div></li>
+          <li class="why__item reveal"><span class="why__mark" aria-hidden="true">✦</span><div><h3>SEO basics built in</h3><p>Semantic HTML, meta tags, social previews and clean structure from day one.</p></div></li>
+          <li class="why__item reveal"><span class="why__mark" aria-hidden="true">✦</span><div><h3>Mobile-first</h3><p>Most of your visitors are on a phone, so I design for the phone first.</p></div></li>
+          <li class="why__item reveal"><span class="why__mark" aria-hidden="true">✦</span><div><h3>Clear communication</h3><p>Regular updates, honest timelines, and quick replies across time zones.</p></div></li>
+          <li class="why__item reveal"><span class="why__mark" aria-hidden="true">✦</span><div><h3>Revisions included</h3><p>Revision rounds are part of every project, so you sign off only when you're happy.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!--
+      ================= TESTIMONIALS =================
+      Left out on purpose: no real testimonials yet, and fake ones hurt trust.
+      When you have real client quotes, add a section here.
+    -->
+
+    <!-- ================= FAQ ================= -->
+    <section class="faq section" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2 class="section-title" id="faq-title">Questions, <span class="soft">answered.</span></h2>
+        </div>
+        <div class="faq__list">
+          <details class="faq__item reveal">
+            <summary>How long does a website take?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>A landing page usually takes about 1–2 weeks, and a multi-page business site or storefront about 2–5 weeks, depending on scope and how quickly content and feedback come in. You get an exact timeline in your quote.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>How do you price projects?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>I quote a fixed price per project, based on the number of pages, features (forms, payments, CMS, integrations) and timeline. After a short discovery call you get a clear quote with no hourly surprises.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Are revisions included?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>Yes. Every project includes revision rounds at the design stage and again before launch. The exact number is written into your quote, so you always know what's covered.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Can you help with hosting and my domain?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>Yes. I'll help you choose a domain, connect it, and deploy on fast, low-cost hosting such as Vercel or Netlify, many of which have free tiers. You own every account and every file.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Do you offer maintenance after launch?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>Yes. There's a support window after launch for any fixes, and after that I'm available for content updates, new pages and features, either as needed or on a monthly plan.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Do you work with clients outside India?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>Yes. I work with clients worldwide, communicating over email, WhatsApp or video calls, and I schedule check-ins to overlap with your working hours.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA + CONTACT ================= -->
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="contact__glow" aria-hidden="true"></div>
+      <div class="container contact__inner">
+        <div class="contact__copy reveal">
+          <p class="eyebrow">Start a project</p>
+          <h2 class="contact__title" id="contact-title">Let's build the site your business <span class="accent-text">deserves.</span></h2>
+          <p class="section-sub">Tell me what you need and I'll get back to you within 24 hours with next steps.</p>
+          <div class="contact__direct">
+            <a class="btn btn--accent magnetic" href="https://wa.me/918742969444?text=Hi%20Aarushi%2C%20I%27d%20like%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="btn__icon"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+              WhatsApp me
+            </a>
+            <a class="btn btn--ghost magnetic" href="mailto:aarushi.mamgain.dev@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="btn__icon"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg>
+              Email me
+            </a>
+          </div>
+          <ul class="contact__meta">
+            <li><span>Email</span><a href="mailto:aarushi.mamgain.dev@gmail.com">aarushi.mamgain.dev@gmail.com</a></li>
+            <li><span>Phone</span><a href="tel:+918742969444">+91 87429 69444</a></li>
+            <li><span>Based in</span>India · working with clients worldwide</li>
+          </ul>
+        </div>
+
+        <!--
+          CONTACT FORM
+          • Formspree: create a free form at https://formspree.io, then put your form ID
+            (the part after /f/) into CONFIG.formspreeId at the top of js/main.js.
+          • If formspreeId is empty, the form sends in the background via FormSubmit.co to the email in CONFIG.email.
+        -->
+        <form class="form card reveal" id="contact-form" novalidate>
+          <div class="form__row">
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Your name" />
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="you@company.com" />
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="f-type">Project type</label>
+              <select id="f-type" name="project_type" required>
+                <option value="" disabled selected>Choose one</option>
+                <option>Landing page</option>
+                <option>Business website</option>
+                <option>Portfolio</option>
+                <option>E-commerce storefront</option>
+                <option>Restaurant / local business</option>
+                <option>SaaS / product page</option>
+                <option>Redesign</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-budget">Budget range</label>
+              <select id="f-budget" name="budget">
+                <option value="" disabled selected>Choose a range</option>
+                <option>Under $500</option>
+                <option>$500 – $1,000</option>
+                <option>$1,000 – $2,500</option>
+                <option>$2,500 – $5,000</option>
+                <option>$5,000+</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-msg">Tell me about your project</label>
+            <textarea id="f-msg" name="message" rows="5" required placeholder="What does your business do, what should the site achieve, and do you have a deadline?"></textarea>
+          </div>
+          <!-- Honeypot field for spam bots: hidden from people -->
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <button class="btn btn--accent btn--lg btn--block magnetic" type="submit">Send project details <span aria-hidden="true">→</span></button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__mark">AM</span>
+        <p>Custom coded websites,<br />designed &amp; built by Aarushi Mamgain.</p>
+      </div>
+      <a href="#top" class="footer__top magnetic" aria-label="Back to top">↑</a>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> Aarushi Mamgain. All rights reserved.</p>
+      <p>Hand-coded with HTML, CSS &amp; JS.</p>
+    </div>
+  </footer>
+
+  <!-- Project details dialog -->
+  <dialog class="modal" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal__inner">
+      <button class="modal__close" type="button" aria-label="Close details">✕</button>
+      <p class="showcase__type" id="modal-type"></p>
+      <h3 class="modal__title" id="modal-title"></h3>
+      <p class="modal__desc" id="modal-desc"></p>
+      <h4>Highlights</h4>
+      <ul class="modal__list" id="modal-highlights"></ul>
+      <h4>Stack</h4>
+      <ul class="tags" id="modal-tags"></ul>
+      <a class="btn btn--accent" id="modal-live" href="#" target="_blank" rel="noopener">Visit Live Site <span aria-hidden="true">↗</span></a>
+    </div>
+  </dialog>
+
+  <!-- ============ Libraries (deferred so they never block first paint) ============ -->
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>
