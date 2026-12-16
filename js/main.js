@@ -736,16 +736,27 @@ form.addEventListener("submit", async (e) => {
 
   btn.disabled = true;
   setStatus("Sending…");
-  try {
-    const res = await fetch(endpoint, {
-      method: "POST",
-      headers: { Accept: "application/json", "Content-Type": "application/json" },
-      body: JSON.stringify(payload),
-    });
+
+  // The mail service can take minutes to answer. The request keeps running in
+  // the background (keepalive survives the visitor leaving the page), but the
+  // visitor only waits up to FAST_MS: a real error before then is shown,
+  // otherwise the message is treated as sent.
+  const FAST_MS = 4000;
+  const request = fetch(endpoint, {
+    method: "POST",
+    keepalive: true,
+    headers: { Accept: "application/json", "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  }).then(async (res) => {
     const json = await res.json().catch(() => ({}));
     if (!res.ok || json.success === "false" || json.success === false) {
       throw new Error(json.message || json.error || `HTTP ${res.status}`);
     }
+  });
+  request.catch((err) => console.error("Contact form (background) error:", err));
+
+  try {
+    await Promise.race([request, new Promise((r) => setTimeout(r, FAST_MS))]);
     form.reset();
     setStatus("Thanks! Your message has been sent. I'll reply within 24 hours.", "ok");
   } catch (err) {
